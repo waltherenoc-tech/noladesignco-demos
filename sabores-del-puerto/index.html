@@ -1,0 +1,138 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sabores del Puerto | Comida hondureña en Gretna, LA</title><meta name="description" content="Comida hondureña y centroamericana en Gretna, LA: pescado frito, carne asada, pollo con tajadas y desayunos desde las 8 AM.">
+<meta property="og:image" content="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_1200,h_630/demos/sabores/pescado-entero">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}html,body{overflow-x:hidden}
+body{margin:0;line-height:1.55}img{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+html[lang=en] [data-es],html[lang=es] [data-en]{display:none!important}
+.demo{background:#000;color:#bbb;font:500 12px/1.4 system-ui,sans-serif;text-align:center;padding:.45rem 1rem}
+.demo a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}.demo b{color:#fff}
+@media(max-width:640px){.demo .dc{display:block;margin-top:.15rem}}
+header{position:absolute;left:0;right:0;z-index:30}
+header.solid{position:fixed;top:0;animation:drop .3s ease}
+@keyframes drop{from{transform:translateY(-100%)}to{transform:none}}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:1rem}
+.links{display:flex;align-items:center;gap:1.8rem;list-style:none;margin:0;padding:0}
+.links a{text-decoration:none}
+.navr{display:flex;align-items:center;gap:.7rem}
+.burger{display:none;background:none;border:0;color:inherit;padding:.3rem;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:5px 0}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:.6rem 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:700;color:var(--A)}
+.f{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.9rem}.f label{font-size:.82rem;font-weight:600}
+.f input,.f select,.f textarea{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--field);color:inherit}
+.f textarea{min-height:100px;resize:vertical}.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.ok{display:none;margin-top:.8rem;padding:.9rem 1rem;border-radius:var(--r);font-weight:600}.ok.show{display:block}
+.mapf{width:100%;height:360px;border:0;display:block}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.callbar{display:none}
+@media(max-width:860px){
+ .links{position:fixed;inset:0 0 0 auto;width:min(82vw,330px);flex-direction:column;align-items:flex-start;gap:0;padding:6rem 1.8rem;background:var(--menu);transform:translateX(100%);visibility:hidden;transition:transform .28s,visibility .28s;box-shadow:-10px 0 40px rgba(0,0,0,.35);z-index:40}
+ .links.open{transform:none;visibility:visible}.links li{width:100%}.links a{display:block;padding:1rem 0;border-bottom:1px solid rgba(128,128,128,.25);font-size:1.15rem}
+ .burger{display:block;position:relative;z-index:50}.hide-m{display:none!important}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+ .callbar a{flex:1;text-align:center;padding:1rem .5rem;font-weight:700;text-decoration:none}
+ body{padding-bottom:58px}.mapf{height:280px}.row2{grid-template-columns:1fr}
+}
+@media(max-width:360px){.wrap{width:calc(100% - 1.6rem)}}
+
+:root{--bg:#f4f8fa;--fg:#0f2733;--A:#0a73c2;--B:#f2b53b;--line:#d9e5ec;--r:14px;--field:#fff;--menu:#0f2733}
+body{font-family:'Figtree',sans-serif;background:var(--bg);color:var(--fg)}
+h1,h2,h3{font-family:'Young Serif',serif;font-weight:400;line-height:1.02;margin:0}
+header{color:#fff}header.solid{background:rgba(15,39,51,.93);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.links{color:#fff}
+.logo{text-decoration:none;font-family:'Young Serif',serif;font-size:1.45rem;line-height:1}.logo small{display:block;font-family:'Figtree';font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--B);margin-top:.25rem}
+.links a{font-weight:600;font-size:.95rem}
+.lang{background:none;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:99px;padding:.35rem .75rem;font-size:.8rem;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--B);color:#0f2733;text-decoration:none;font-weight:700;padding:.95rem 1.5rem;border-radius:999px;border:0;cursor:pointer}
+.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}.btn.b{background:var(--A);color:#fff}.btn.sm{padding:.6rem 1rem;font-size:.9rem}
+.hero{position:relative;min-height:92svh;color:#fff;display:flex;align-items:center;overflow:hidden;background:#0f2733}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(15,39,51,.92) 0%,rgba(15,39,51,.55) 55%,rgba(15,39,51,.15) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:8rem 0 4rem}
+.flag{display:inline-flex;align-items:center;gap:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.74rem;color:var(--B)}
+.flag i{width:28px;height:18px;border-radius:2px;background:linear-gradient(#0a73c2 0 33%,#fff 33% 66%,#0a73c2 66%);position:relative}
+.hero h1{font-size:clamp(2.8rem,7vw,6rem);margin:1.1rem 0 1.2rem;max-width:13ch}
+.hero p{font-size:1.15rem;max-width:33rem;color:#dde8ee;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+.meta{display:flex;gap:2rem;flex-wrap:wrap;margin-top:2.4rem;font-size:.92rem;color:#c9d7df}.meta b{display:block;color:#fff;font-size:1.05rem}.meta a{text-decoration:none}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#46c37b;margin-right:.4rem}.dot.off{background:#d0574c}
+.wave{display:block;width:100%;height:60px;margin-top:-59px;position:relative;z-index:3}
+section{padding:5.5rem 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.4rem}
+.sh h2{font-size:clamp(2.3rem,5vw,3.6rem)}.sh p{max-width:28rem;margin:0;color:#4d6470}
+.eb{color:var(--A);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.74rem;margin-bottom:.7rem}
+.plates{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.pl{background:#fff;border-radius:20px;overflow:hidden;border:1px solid var(--line)}
+.pl img{width:100%;aspect-ratio:4/3;object-fit:cover}.pl div{padding:1.2rem 1.3rem 1.4rem}
+.pl h3{font-size:1.4rem;margin-bottom:.35rem}.pl p{margin:0;color:#4d6470;font-size:.95rem}
+.break{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.break .ph{border-radius:24px;overflow:hidden;aspect-ratio:4/5}.break .ph img{width:100%;height:100%;object-fit:cover}
+.times{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.6rem}
+.times div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem}.times b{display:block;font-family:'Young Serif';font-size:1.6rem;color:var(--A)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:.7rem}
+.gal figure{margin:0;border-radius:16px;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}.ga{grid-column:span 2;grid-row:span 2}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:2rem}
+.card h3{font-size:1.7rem;margin-bottom:1rem}.tel{display:block;font-family:'Young Serif';font-size:1.9rem;text-decoration:none;margin-top:1rem;color:var(--A)}
+.ok{background:#e3f1fb;color:#0a5590}
+footer{background:#0f2733;color:#a9bcc6;padding:2.6rem 0;font-size:.9rem}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.callbar .c1{background:var(--B);color:#0f2733}.callbar .c2{background:var(--A);color:#fff}
+@media(max-width:960px){.plates{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.break,.visit{grid-template-columns:1fr}.break .ph{aspect-ratio:4/3}.hero .wrap{padding:7rem 0 4rem}section{padding:4.2rem 0}.card{padding:1.4rem}}
+@media(max-width:520px){.plates{grid-template-columns:1fr}.gal{grid-auto-rows:150px}.times{grid-template-columns:1fr}}
+</style></head><body>
+<div class="demo">Propuesta de diseño para Sabores del Puerto &middot; <b>NolaDesignCo</b> <span class="dc"><a href="tel:+15048757072">504-875-7072</a> &middot; <a href="https://wa.me/19853035305" target="_blank" rel="noopener">WhatsApp 985-303-5305</a> &middot; <a href="mailto:info@noladesignco.com">info@noladesignco.com</a></span></div>
+<header id="hdr"><div class="wrap nav"><a class="logo" href="#top">Sabores del Puerto<small><span data-es>Cocina catracha</span><span data-en>Honduran kitchen</span></small></a>
+<ul class="links" id="links"><li><a href="#platos"><span data-es>Platos</span><span data-en>Dishes</span></a></li><li><a href="#desayuno"><span data-es>Desayunos</span><span data-en>Breakfast</span></a></li><li><a href="#galeria"><span data-es>Galería</span><span data-en>Gallery</span></a></li><li><a href="#visitanos"><span data-es>Visítanos</span><span data-en>Visit</span></a></li></ul>
+<div class="navr"><button class="lang" id="lang"><span data-es>EN</span><span data-en>ES</span></button><a class="btn sm hide-m" href="#ordenar"><span data-es>Ordenar</span><span data-en>Order</span></a><button class="burger" id="burger" aria-label="Menu" aria-expanded="false" style="color:#fff"><span></span><span></span><span></span></button></div></div></header>
+<main id="top">
+<section class="hero" style="padding:0"><img src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_1800,h_1100/demos/sabores/salon" alt="Sabores del Puerto" fetchpriority="high"><div class="wrap">
+<div class="flag"><i></i><span data-es>Comida hondureña · Gretna</span><span data-en>Honduran food · Gretna</span></div>
+<h1><span data-es>El sabor del puerto, en Belle Chasse Hwy.</span><span data-en>Flavors from the port, on Belle Chasse Hwy.</span></h1>
+<p><span data-es>Pescado frito, carne asada, pollo con tajadas y licuados naturales. Desayuno desde las 8 de la mañana, todos los días.</span><span data-en>Fried fish, carne asada, chicken with plantain chips and fresh licuados. Breakfast from 8 AM, every day.</span></p>
+<div class="cta"><a class="btn" href="#ordenar"><span data-es>Ordenar para recoger</span><span data-en>Order for pickup</span></a><a class="btn o" href="tel:+15043249870">(504) 324-9870</a></div>
+<div class="meta"><a href="https://www.google.com/maps/search/?api=1&query=Sabores%20del%20Puerto%202112%20Belle%20Chasse%20Hwy%20%237%2C%20Gretna%2C%20LA%2070056" target="_blank" rel="noopener"><b>4.5 ★</b><span data-es>73 reseñas en Google</span><span data-en>73 Google reviews</span></a><div><b id="openNow">—</b></div><div><b><span data-es>Porciones grandes</span><span data-en>Big portions</span></b><span data-es>para compartir</span><span data-en>made to share</span></div></div>
+</div></section>
+<svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 C 240 60 480 0 720 30 C 960 60 1200 0 1440 30 L1440 60 L0 60Z" fill="#f4f8fa"/></svg>
+<section id="platos"><div class="wrap">
+<div class="sh rv"><div><div class="eb"><span data-es>De nuestra cocina</span><span data-en>From our kitchen</span></div><h2><span data-es>Los que más piden</span><span data-en>Most ordered</span></h2></div><p><span data-es>Comida fresca y casera, servida caliente. Pregunta por los platos del día.</span><span data-en>Fresh, homemade food served hot. Ask about the daily specials.</span></p></div>
+<div class="plates"><article class="pl rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_525/demos/sabores/pescado-entero" alt="Pescado frito entero"><div><h3><span data-es>Pescado frito entero</span><span data-en>Whole fried fish</span></h3><p><span data-es>Al estilo de la costa, con tajadas, ensalada y salsa.</span><span data-en>Coast style, with plantain chips, slaw and sauce.</span></p></div></article><article class="pl rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_525/demos/sabores/carne-asada" alt="Carne asada mixta"><div><h3><span data-es>Carne asada mixta</span><span data-en>Mixed carne asada</span></h3><p><span data-es>Carne asada con arroz, frijoles, plátano y tortillas.</span><span data-en>Grilled steak with rice, beans, plantain and tortillas.</span></p></div></article><article class="pl rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_525/demos/sabores/plato-tipico" alt="Plato típico"><div><h3><span data-es>Plato típico</span><span data-en>Typical plate</span></h3><p><span data-es>Lo clásico catracho, como en casa.</span><span data-en>The Honduran classic, like at home.</span></p></div></article><article class="pl rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_525/demos/sabores/parrillada" alt="Parrillada"><div><h3><span data-es>Parrillada</span><span data-en>Mixed grill</span></h3><p><span data-es>Para compartir con la familia.</span><span data-en>Made for sharing with the family.</span></p></div></article><article class="pl rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_525/demos/sabores/mariscos" alt="Mariscos"><div><h3><span data-es>Mariscos</span><span data-en>Seafood</span></h3><p><span data-es>Camarones y sabores del puerto.</span><span data-en>Shrimp and flavors from the port.</span></p></div></article><article class="pl rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_525/demos/sabores/mixto" alt="Pollo con tajadas"><div><h3><span data-es>Pollo con tajadas</span><span data-en>Chicken & plantain chips</span></h3><p><span data-es>Pollo frito sobre tajadas con repollo y aderezo.</span><span data-en>Fried chicken over plantain chips with slaw.</span></p></div></article></div></div></section>
+<section id="desayuno" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap break">
+<div class="rv"><div class="eb"><span data-es>Desayunos</span><span data-en>Breakfast</span></div><h2><span data-es>Abrimos a las 8. El café ya está listo.</span><span data-en>We open at 8. Coffee is ready.</span></h2>
+<p style="color:#4d6470;font-size:1.08rem"><span data-es>Desayuno catracho con huevos, frijoles, plátano, queso y tortillas recién hechas. Para empezar el día como en casa.</span><span data-en>Honduran breakfast with eggs, beans, plantain, cheese and fresh tortillas. Start the day like back home.</span></p>
+<div class="times"><div><b>8 AM – 9 PM</b><span data-es>Lunes a sábado</span><span data-en>Monday–Saturday</span></div><div><b>8 AM – 8 PM</b><span data-es>Domingo</span><span data-en>Sunday</span></div></div></div>
+<div class="ph rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_800,h_1000/demos/sabores/desayuno" alt="Desayuno"></div></div></section>
+<section id="galeria"><div class="wrap"><div class="sh rv"><div><div class="eb"><span data-es>Galería</span><span data-en>Gallery</span></div><h2><span data-es>Ven con hambre</span><span data-en>Come hungry</span></h2></div></div>
+<div class="gal"><figure class="ga rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_900,h_820/demos/sabores/interior" alt="Interior"></figure><figure class="rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_500,h_400/demos/sabores/licuado" alt="Licuado"></figure><figure class="rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_500,h_400/demos/sabores/pescado-entero" alt="Pescado"></figure><figure class="rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_500,h_400/demos/sabores/carne-asada" alt="Carne asada"></figure><figure class="rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_500,h_400/demos/sabores/fachada" alt="Fachada"></figure></div></div></section>
+<section id="visitanos" style="padding-top:0"><div class="wrap visit">
+<div class="card rv"><h3><span data-es>Horario</span><span data-en>Hours</span></h3><table class="hours" id="hours"></table><p style="margin-top:1.2rem">2112 Belle Chasse Hwy #7, Gretna, LA 70056</p><a class="tel" href="tel:+15043249870">(504) 324-9870</a>
+<div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem"><a class="btn b sm" href="https://www.google.com/maps/dir/?api=1&destination=Sabores%20del%20Puerto%202112%20Belle%20Chasse%20Hwy%20%237%2C%20Gretna%2C%20LA%2070056" target="_blank" rel="noopener"><span data-es>Cómo llegar</span><span data-en>Directions</span></a></div></div>
+<form class="card rv" id="ordenar" data-sms><h3><span data-es>Ordena para recoger</span><span data-en>Order for pickup</span></h3>
+<div class="row2"><div class="f"><label><span data-es>Nombre</span><span data-en>Name</span></label><input name="Nombre" required></div><div class="f"><label><span data-es>Teléfono</span><span data-en>Phone</span></label><input name="Tel" type="tel" required></div></div>
+<div class="f"><label><span data-es>Hora para recoger</span><span data-en>Pickup time</span></label><input name="Hora" type="time" required></div>
+<div class="f"><label><span data-es>Tu pedido</span><span data-en>Your order</span></label><textarea name="Pedido" required placeholder="1 Pescado frito, 2 Licuados..."></textarea></div>
+<button class="btn b" type="submit" style="width:100%"><span data-es>Enviar pedido</span><span data-en>Send order</span></button>
+<div class="ok"><span data-es>¡Listo! Se abrirá tu app de mensajes con el pedido.</span><span data-en>Done! Your messages app will open with the order.</span></div></form>
+</div></section>
+<iframe class="mapf" loading="lazy" src="https://maps.google.com/maps?q=Sabores%20del%20Puerto%2C%202112%20Belle%20Chasse%20Hwy%20%237%2C%20Gretna%2C%20LA%2070056&z=15&output=embed" title="Mapa"></iframe>
+</main>
+<footer><div class="wrap"><div>&copy; <span data-y></span> Sabores del Puerto &middot; 2112 Belle Chasse Hwy #7, Gretna, LA 70056</div><div><span data-es>Sitio por</span><span data-en>Site by</span> NolaDesignCo</div></div></footer>
+<div class="callbar"><a class="c1" href="tel:+15043249870"><span data-es>Llamar</span><span data-en>Call</span></a><a class="c2" href="#ordenar"><span data-es>Ordenar</span><span data-en>Order</span></a></div>
+<script>
+(function(){
+var H=[["Lunes", "Monday", "8 AM – 9 PM", [480, 1260]], ["Martes", "Tuesday", "8 AM – 9 PM", [480, 1260]], ["Miércoles", "Wednesday", "8 AM – 9 PM", [480, 1260]], ["Jueves", "Thursday", "8 AM – 9 PM", [480, 1260]], ["Viernes", "Friday", "8 AM – 9 PM", [480, 1260]], ["Sábado", "Saturday", "8 AM – 9 PM", [480, 1260]], ["Domingo", "Sunday", "8 AM – 8 PM", [480, 1200]]];var t=document.getElementById('hours'),now=new Date(),i=(now.getDay()+6)%7,min=now.getHours()*60+now.getMinutes();
+if(t){H.forEach(function(h,k){var tr=document.createElement('tr');if(k===i)tr.className='today';tr.innerHTML='<td><span data-es>'+h[0]+'</span><span data-en>'+h[1]+'</span></td><td>'+(h[2]?h[2]:'<span data-es>Cerrado</span><span data-en>Closed</span>')+'</td>';t.appendChild(tr)});}
+var th=H[i],open=th[3]&&min>=th[3][0]&&min<th[3][1];var oe=document.getElementById('openNow');
+if(oe)oe.innerHTML='<span class="dot'+(open?'':' off')+'"></span>'+(open?'<span data-es>Abierto ahora</span><span data-en>Open now</span>':'<span data-es>Cerrado ahora</span><span data-en>Closed now</span>')+(th[2]?' &middot; <span data-es>Hoy</span><span data-en>Today</span> '+th[2]:'');
+document.querySelectorAll('[data-y]').forEach(function(x){x.textContent=now.getFullYear()});
+var html=document.documentElement,lb=document.getElementById('lang');try{var s=localStorage.getItem('sab-lang');if(s)html.lang=s}catch(e){}
+if(lb)lb.onclick=function(){html.lang=html.lang==='es'?'en':'es';try{localStorage.setItem('sab-lang',html.lang)}catch(e){}};
+var b=document.getElementById('burger'),l=document.getElementById('links');b.onclick=function(){l.classList.toggle('open');b.setAttribute('aria-expanded',l.classList.contains('open'))};
+l.querySelectorAll('a').forEach(function(a){a.onclick=function(){l.classList.remove('open')}});
+var hd=document.getElementById('hdr');addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>window.innerHeight*.55)},{passive:true});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+document.querySelectorAll('form[data-sms]').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();var p=[];f.querySelectorAll('[name]').forEach(function(x){if(x.value)p.push(x.name+': '+x.value)});var ok=f.querySelector('.ok');if(ok)ok.classList.add('show');var body=encodeURIComponent("Pedido Sabores del Puerto"+'\n'+p.join('\n'));setTimeout(function(){location.href='sms:+15043249870?&body='+body},400)})});
+})();
+</script></body></html>

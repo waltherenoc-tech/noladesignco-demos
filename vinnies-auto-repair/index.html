@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vinnie&#x27;s Auto Repair | Marrero, LA</title>
+<meta name="description" content="Auto repair, used cars and refurbished appliances under one roof. Fast service and fair prices, and sometimes the final bill is lower than the estimate.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{overflow-x:hidden}body{margin:0;line-height:1.55}figure{margin:0}img,iframe{max-width:100%;display:block}
+a{color:inherit}button,input,select,textarea{font:inherit}
+.wrap{width:min(1160px,100% - 2.5rem);margin-inline:auto}
+.demo{font:500 12px/1.4 system-ui,sans-serif;background:#111;color:#ddd;text-align:center;padding:.45rem 1rem}
+.demo a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}.demo b{color:#fff}@media(max-width:640px){.demo .dc{display:block;margin-top:.15rem}}
+.hdr{position:sticky;top:0;z-index:40}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 0}
+.nav ul{list-style:none;display:flex;gap:1.6rem;margin:0;padding:0}
+.nav ul a{text-decoration:none}
+.burger{display:none;background:none;border:0;padding:.4rem;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;margin:5px 0;background:currentColor}
+.callbar{display:none}
+.mapf{width:100%;height:340px;border:0}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:.55rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:700}
+.hours tr.today td:first-child::after{content:" · today";font-weight:500;opacity:.7}
+html[lang=es] .hours tr.today td:first-child::after{content:" · hoy"}
+form .f{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.9rem}
+form input,form select,form textarea{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r,4px);background:var(--field,#fff);color:inherit}
+form textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.ok{display:none;padding:1rem;border-radius:var(--r,4px);margin-top:.8rem}
+.ok.show{display:block}
+.ph{position:relative;overflow:hidden;min-height:220px}
+.ph figcaption{position:absolute;left:.8rem;bottom:.7rem;font:600 11px/1.3 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#fff;padding:.35rem .55rem;border-radius:3px}
+.lang{border:1px solid currentColor;background:none;color:inherit;border-radius:99px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer}
+html[lang=en] [data-es],html[lang=es] [data-en]{display:none!important}
+@media (max-width:860px){
+ .nav ul{position:fixed;inset:0 0 0 auto;width:min(80vw,320px);flex-direction:column;gap:0;padding:5rem 1.6rem;transform:translateX(100%);visibility:hidden;transition:transform .25s,visibility .25s;box-shadow:-10px 0 30px rgba(0,0,0,.2);z-index:50}
+ .nav ul.open{transform:none;visibility:visible}.nav ul li a{display:block;padding:.9rem 0;border-bottom:1px solid var(--line);font-size:1.1rem}
+ .burger{display:block;position:relative;z-index:60}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
+ .callbar a{flex:1;text-align:center;padding:.95rem .5rem;font-weight:700;text-decoration:none}
+ body{padding-bottom:58px}.row2{grid-template-columns:1fr}.mapf{height:280px}
+}
+@media (max-width:400px){.wrap{width:calc(100% - 1.6rem)}}
+
+:root{--ink:#121212;--A:#e5482d;--line:#2b2b2b;--bg:#f4f3ef;--r:0}
+body{font-family:'Public Sans',sans-serif;color:var(--ink);background:var(--bg)}
+h1,h2,h3{font-family:'Big Shoulders Display',sans-serif;font-weight:900;text-transform:uppercase;line-height:.9;margin:0}
+.hdr{background:var(--ink);color:#fff;border-bottom:4px solid var(--A)}
+.logo{text-decoration:none;font-family:'Big Shoulders Display';font-weight:900;font-size:1.7rem;text-transform:uppercase}
+.logo b{background:var(--A);color:#111;padding:0 .3rem;margin-left:.25rem}
+.nav ul{background:var(--ink)}.nav ul a{font-weight:700;text-transform:uppercase;font-size:.85rem;letter-spacing:.08em}
+.navr{display:flex;align-items:center;gap:1.2rem}
+.btn{display:inline-block;background:var(--A);color:#111;padding:1rem 1.6rem;text-decoration:none;font-weight:700;text-transform:uppercase;letter-spacing:.06em;border:0;cursor:pointer;font-size:.9rem}
+.btn.d{background:#fff;color:#111}
+.hero{background:var(--ink);color:#fff;padding:4.5rem 0 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:end}
+.badge{display:inline-block;background:var(--A);color:#111;font-weight:700;text-transform:uppercase;font-size:.8rem;padding:.35rem .7rem;letter-spacing:.08em}
+.hero h1{font-size:clamp(3rem,9vw,7rem);margin:1rem 0}
+.hero p{font-size:1.1rem;color:#cfcfcf;max-width:34rem}
+.hero .cta{display:flex;gap:.7rem;flex-wrap:wrap;margin:2rem 0 3.5rem}
+.sign{background:#1d1d1d;border:2px solid var(--A);padding:1.4rem 1.6rem;margin-bottom:3.5rem}
+.sign .hours td{border-color:#333;font-size:.92rem;color:#ddd}
+.sign h3{font-size:1.6rem;color:var(--A);margin-bottom:.6rem}
+.tape{height:18px;background:repeating-linear-gradient(-45deg,var(--A) 0 18px,#111 18px 36px)}
+section{padding:4.5rem 0}
+h2{font-size:clamp(2.4rem,6vw,4.2rem);margin-bottom:2rem}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.svc div{background:#fff;border:2px solid var(--ink);padding:1.4rem 1.4rem 1.3rem;font-weight:700;font-size:1.1rem;display:flex;gap:.8rem;align-items:center;box-shadow:6px 6px 0 var(--A)}
+.svc div::before{content:"";width:14px;height:14px;background:var(--A);border:2px solid var(--ink);flex:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.ph{min-height:330px;background:linear-gradient(135deg,#2b2b2b,#0e0e0e);border:2px solid var(--ink)}
+.ph::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;border:16px solid #444;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:inset 0 0 0 26px #222,inset 0 0 0 30px var(--A)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+.trust div{border-top:4px solid var(--ink);padding-top:.8rem}.trust b{display:block;font-family:'Big Shoulders Display';font-size:2.4rem}
+.trust a{text-decoration:none}
+form{background:#fff;border:2px solid var(--ink);padding:2rem}
+label{font-weight:700;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+form input,form select,form textarea{border:2px solid #ccc}
+.ok{background:var(--A);color:#111;font-weight:700}
+.hnote{color:#ddd}
+footer{background:var(--ink);color:#aaa;padding:2.2rem 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.callbar a.cb1{background:var(--A);color:#111}.callbar a.cb2{background:var(--ink);color:#fff}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){.hero .wrap,.two{grid-template-columns:1fr}.hero .cta{margin-bottom:1.5rem}.hero{padding-top:3rem}}
+@media(max-width:520px){.svc{grid-template-columns:1fr}.trust{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="demo">Design proposal for Vinnie&#x27;s Auto Repair &middot; <b>NolaDesignCo</b> <span class="dc"><a href="tel:+15048757072">504-875-7072</a> &middot; <a href="https://wa.me/19853035305" target="_blank" rel="noopener">WhatsApp 985-303-5305</a> &middot; <a href="mailto:info@noladesignco.com">info@noladesignco.com</a></span></div>
+
+<header class="hdr"><div class="wrap nav">
+<a class="logo" href="#">Vinnie&#x27;s Auto<b>Repair</b></a>
+<div class="navr"><ul><li><a href="#services">Services</a></li><li><a href="#why">Why us</a></li><li><a href="#appt">Appointment</a></li></ul><button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><span class="badge">Repairs · Used cars · Appliances</span>
+<h1>The honest shop on 4th Street.</h1>
+<p>Auto repair, used cars and refurbished appliances under one roof. Fast service and fair prices, and sometimes the final bill is lower than the estimate.</p>
+<div class="cta"><a class="btn" href="tel:+15043473637">Call 504-347-3637</a><a class="btn d" href="#appt">Book a service</a></div></div>
+<div class="sign"><h3>Shop hours</h3><table class="hours"><tr data-i="0"><td>Monday</td><td>7 AM – 5 PM</td></tr><tr data-i="1"><td>Tuesday</td><td>7 AM – 5 PM</td></tr><tr data-i="2"><td>Wednesday</td><td>7 AM – 5 PM</td></tr><tr data-i="3"><td>Thursday</td><td>7 AM – 5 PM</td></tr><tr data-i="4"><td>Friday</td><td>7 AM – 5 PM</td></tr><tr data-i="5"><td>Saturday</td><td>8 AM – 12 PM</td></tr><tr data-i="6"><td>Sunday</td><td>Closed</td></tr></table></div>
+</div><div class="tape"></div></section>
+<section id="services"><div class="wrap"><h2>What we fix</h2><div class="svc"><div>General auto repair</div><div>Used cars for sale</div><div>Refurbished washers &amp; dryers</div><div>30-day appliance warranty</div><div>Fleet &amp; work trucks</div><div>Estimates before work</div></div></div></section>
+<section id="why" style="padding-top:0"><div class="wrap two">
+<figure class="ph"><figcaption>Shop / bay photo</figcaption></figure>
+<div><h2>Straight answers</h2><p>We tell you what's wrong, what it costs, and how long it takes before we touch your car. No upsell, no runaround.</p>
+<div class="trust"><div><a href="https://www.google.com/maps/search/?api=1&query=Vinnie%27s%20Auto%20Repair%205000%204th%20St%2C%20Marrero%2C%20LA%2070072" target="_blank" rel="noopener"><b>4.6&#9733;</b></a>Google</div><div><b>78</b>Reviews</div><div><b>Marrero</b>Local shop</div></div></div>
+</div></section>
+<section id="appt" style="padding-top:0"><div class="wrap two">
+<div><h2>Book a service</h2><p>Tell us the car and the problem. Your phone sends it to the shop by text.</p><p><strong>Vinnie&#x27;s Auto Repair and Used Cars LLC</strong><br>5000 4th St, Marrero, LA 70072</p>
+<iframe class="mapf" loading="lazy" src="https://maps.google.com/maps?q=Vinnie%27s%20Auto%20Repair%2C%205000%204th%20St%2C%20Marrero%2C%20LA%2070072&z=15&output=embed" title="Map" style="border:2px solid #121212"></iframe></div>
+<form data-sms>
+<div class="row2"><div class="f"><label>Name</label><input name="Name" required></div><div class="f"><label>Phone</label><input name="Phone" type="tel" required></div></div>
+<div class="row2"><div class="f"><label>Year / make / model</label><input name="Vehicle" placeholder="2017 Toyota Camry" required></div><div class="f"><label>Service</label><select name="Service"><option>General auto repair</option><option>Used cars for sale</option><option>Refurbished washers &amp; dryers</option><option>30-day appliance warranty</option><option>Fleet &amp; work trucks</option><option>Estimates before work</option><option>Not sure</option></select></div></div>
+<div class="f"><label>What's going on?</label><textarea name="Problem"></textarea></div>
+<div class="f"><label>Preferred day</label><input name="Day" type="date"></div>
+<button class="btn" type="submit" style="width:100%">Send request</button>
+<div class="ok">Ready. Your messages app is opening.</div>
+</form></div></section>
+</main>
+<footer><div class="wrap"><div>&copy; <span data-y></span> Vinnie&#x27;s Auto Repair and Used Cars LLC</div><div><a href="tel:+15043473637">504-347-3637</a></div></div></footer>
+<div class="callbar"><a href="tel:+15043473637" class="cb1">Call</a><a href="https://www.google.com/maps/search/?api=1&query=Vinnie%27s%20Auto%20Repair%205000%204th%20St%2C%20Marrero%2C%20LA%2070072" target="_blank" rel="noopener" class="cb2">Directions</a></div>
+<script>
+(function(){
+var t=document.querySelector('.burger'),m=document.querySelector('.nav ul');
+if(t){t.addEventListener('click',function(){m.classList.toggle('open');t.setAttribute('aria-expanded',m.classList.contains('open'))});
+m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open')})})}
+var d=new Date().getDay(),i=(d+6)%7;document.querySelectorAll('.hours tr[data-i="'+i+'"]').forEach(function(r){r.classList.add('today')});
+var lb=document.querySelector('.lang');if(lb){lb.addEventListener('click',function(){var h=document.documentElement;h.lang=h.lang==='es'?'en':'es';})}
+document.querySelectorAll('form[data-sms]').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();
+var parts=[];f.querySelectorAll('[name]').forEach(function(x){if(x.value)parts.push((x.dataset.label||x.name)+': '+x.value)});
+var body=encodeURIComponent(parts.join('\n'));var ok=f.querySelector('.ok');if(ok)ok.classList.add('show');
+setTimeout(function(){location.href='sms:+15043473637?&body='+body},350);});});
+document.querySelectorAll('[data-y]').forEach(function(x){x.textContent=new Date().getFullYear()});
+})();
+</script>
+</body></html>

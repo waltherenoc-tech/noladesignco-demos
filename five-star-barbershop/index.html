@@ -1,0 +1,154 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five Star Barbershop | Barbería en Terrytown, LA</title><meta name="description" content="Clean fades, freehand designs and sharp line-ups. 10 to 10, seven days a week. Come in on your lunch break, leave brand new."><meta property="og:image" content="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_1200,h_630/demos/fivestar/interior">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}html,body{overflow-x:hidden}
+body{margin:0;line-height:1.55}img{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit}
+.wrap{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+html[lang=en] [data-es],html[lang=es] [data-en]{display:none!important}
+.demo{background:#000;color:#bbb;font:500 12px/1.4 system-ui,sans-serif;text-align:center;padding:.45rem 1rem}
+.demo a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}.demo b{color:#fff}
+@media(max-width:640px){.demo .dc{display:block;margin-top:.15rem}}
+header{position:absolute;left:0;right:0;z-index:30}
+header.solid{position:fixed;top:0;animation:drop .3s ease}
+@keyframes drop{from{transform:translateY(-100%)}to{transform:none}}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:1rem}
+.links{display:flex;align-items:center;gap:1.8rem;list-style:none;margin:0;padding:0}
+.links a{text-decoration:none}
+.navr{display:flex;align-items:center;gap:.7rem}
+.burger{display:none;background:none;border:0;color:inherit;padding:.3rem;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:currentColor;margin:5px 0}
+.hours{width:100%;border-collapse:collapse}.hours td{padding:.6rem 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right}
+.hours tr.today td{font-weight:700;color:var(--A)}
+.f{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.9rem}.f label{font-size:.82rem;font-weight:600}
+.f input,.f select,.f textarea{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--field);color:inherit}
+.f textarea{min-height:100px;resize:vertical}.row2{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.ok{display:none;margin-top:.8rem;padding:.9rem 1rem;border-radius:var(--r);font-weight:600}.ok.show{display:block}
+.mapf{width:100%;height:360px;border:0;display:block}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rv.in{opacity:1;transform:none}
+.callbar{display:none}
+@media(max-width:860px){
+ .links{position:fixed;inset:0 0 0 auto;width:min(82vw,330px);flex-direction:column;align-items:flex-start;gap:0;padding:6rem 1.8rem;background:var(--menu);transform:translateX(100%);visibility:hidden;transition:transform .28s,visibility .28s;box-shadow:-10px 0 40px rgba(0,0,0,.35);z-index:40}
+ .links.open{transform:none;visibility:visible}.links li{width:100%}.links a{display:block;padding:1rem 0;border-bottom:1px solid rgba(128,128,128,.25);font-size:1.15rem}
+ .burger{display:block;position:relative;z-index:50}.hide-m{display:none!important}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:45;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+ .callbar a{flex:1;text-align:center;padding:1rem .5rem;font-weight:700;text-decoration:none}
+ body{padding-bottom:58px}.mapf{height:280px}.row2{grid-template-columns:1fr}
+}
+@media(max-width:360px){.wrap{width:calc(100% - 1.6rem)}}
+
+:root{--bg:#0d0d0e;--fg:#f2f2f2;--A:#e0302a;--muted:#9a9a9e;--card:#161618;--line:#2a2a2e;--r:10px;--field:#0f0f10;--menu:#0d0d0e}
+body{font-family:'Archivo',system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+h1,h2,h3{font-family:'Anton',sans-serif;font-weight:400;line-height:.95;margin:0;text-transform:uppercase;letter-spacing:.01em}
+header{color:#fff}header.solid{background:rgba(13,13,14,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--fg)}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:'Anton';font-weight:400;font-size:1.45rem;text-transform:uppercase;letter-spacing:.01em}
+.logo svg{width:28px;height:28px;fill:var(--A)}
+.links a{font-weight:600;font-size:.88rem;letter-spacing:.1em;text-transform:uppercase}
+.links a:hover{color:var(--A)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--A);color:#fff;text-decoration:none;font-weight:700;padding:1rem 1.6rem;border-radius:var(--r);border:0;cursor:pointer;letter-spacing:.06em;text-transform:uppercase;font-size:.86rem;transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.btn.sm{padding:.65rem 1.1rem}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#000}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;transform:scale(1.04);animation:zoom 14s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.85) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:9rem 0 4.5rem}
+.k{color:var(--A);font-weight:700;letter-spacing:.24em;text-transform:uppercase;font-size:.76rem}
+.hero h1{font-size:clamp(3rem,10vw,8.4rem);margin:.7rem 0 1.1rem;max-width:12ch}
+.hero p{font-size:1.15rem;max-width:34rem;color:#e7e7e7;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:2rem}
+.stats{display:flex;gap:2.4rem;flex-wrap:wrap;margin-top:2.6rem;font-size:.9rem;color:#d6d6d6}
+.stats b{display:block;font-family:'Anton';font-size:2.1rem;color:#fff;line-height:1}
+.stats a{text-decoration:none}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#46c37b;margin-right:.45rem;box-shadow:0 0 0 4px rgba(70,195,123,.2)}.dot.off{background:#d0574c;box-shadow:0 0 0 4px rgba(208,87,76,.2)}
+.open{margin-top:1.4rem;font-size:.95rem;color:#eee}
+section{padding:6rem 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.sh h2{font-size:clamp(2.4rem,6vw,4.6rem)}.sh p{max-width:27rem;margin:0;color:var(--muted)}
+.work{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:.7rem}
+.work figure{margin:0;border-radius:var(--r);overflow:hidden;position:relative;background:#222}
+.work img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.work figure:hover img{transform:scale(1.06)}
+.w1{grid-row:span 2}.w2{grid-row:span 2}.w3{grid-column:span 2}
+.menu{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:start}
+.svc div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.25rem 0;border-bottom:1px solid var(--line)}
+.svc b{font-family:'Anton';font-weight:400;font-size:1.45rem;text-transform:uppercase;letter-spacing:.01em}.svc span{color:var(--muted);text-align:right;font-size:.95rem}
+.stick{position:sticky;top:6rem;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}.stick img{width:100%;height:100%;object-fit:cover}
+.band{background:var(--A);color:#fff;padding:3.2rem 0}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.band h3{font-size:clamp(1.8rem,4vw,3rem)}.band .btn{background:#fff;color:var(--A)}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:calc(var(--r) + 6px);padding:2rem}
+.ok{background:var(--A);color:#fff}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:calc(var(--r) + 6px);overflow:hidden;border:1px solid var(--line)}
+.visit .ph{min-height:340px;position:relative}.visit .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visit .info{padding:2.4rem;background:var(--card)}
+.tel{display:block;font-family:'Anton';font-size:2.2rem;text-decoration:none;margin:1rem 0}
+footer{padding:2.6rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.callbar .c1{background:var(--A);color:#fff}.callbar .c2{background:#111;color:#fff}
+header.solid .btn.o{color:var(--fg);box-shadow:inset 0 0 0 1.5px var(--fg)}
+@media(max-width:860px){.links{color:var(--fg)}}
+@media(max-width:1024px){.work{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}.w3{grid-column:span 2}}
+@media(max-width:860px){.menu,.book,.visit{grid-template-columns:1fr}.stick{position:relative;top:0;aspect-ratio:16/11}.hero .wrap{padding:7rem 0 3rem}section{padding:4.5rem 0}.card{padding:1.4rem}.visit .info{padding:1.6rem}}
+@media(max-width:480px){.work{grid-auto-rows:160px;gap:.5rem}.stats{gap:1.4rem}}
+</style></head><body><div class="demo">Propuesta de diseño para Five Star Barbershop &middot; <b>NolaDesignCo</b> <span class="dc"><a href="tel:+15048757072">504-875-7072</a> &middot; <a href="https://wa.me/19853035305" target="_blank" rel="noopener">WhatsApp 985-303-5305</a> &middot; <a href="mailto:info@noladesignco.com">info@noladesignco.com</a></span></div>
+<header id="hdr"><div class="wrap nav">
+<a class="logo" href="#top"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></svg>Five Star Barbershop</a>
+<ul class="links" id="links"><li><a href="#trabajos"><span data-es>Trabajos</span><span data-en>Work</span></a></li><li><a href="#servicios"><span data-es>Servicios</span><span data-en>Services</span></a></li><li><a href="#citas"><span data-es>Citas</span><span data-en>Book</span></a></li><li><a href="#visitanos"><span data-es>Visítanos</span><span data-en>Visit</span></a></li></ul>
+<div class="navr"><button class="btn sm o" id="lang" style="padding:.45rem .8rem"><span data-es>EN</span><span data-en>ES</span></button><a class="btn sm hide-m" href="#citas"><span data-es>Reservar</span><span data-en>Book now</span></a><button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+</div></header>
+<main id="top">
+<section class="hero" style="padding:0"><img src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_1800,h_1200/demos/fivestar/interior" alt="Five Star Barbershop" fetchpriority="high">
+<div class="wrap"><div class="k"><span data-es>Barbería · Terrytown · Abierto 7 días</span><span data-en>Barbershop · Terrytown · Open 7 days</span></div>
+<h1>Five <span style="color:var(--A)">Star</span> cuts.</h1><p><span data-es>Fades limpios, diseños a mano y line-ups perfectos. De 10 a 10, los siete días. Entra en tu hora de almuerzo y sal como nuevo.</span><span data-en>Clean fades, freehand designs and sharp line-ups. 10 to 10, seven days a week. Come in on your lunch break, leave brand new.</span></p>
+<div class="cta"><a class="btn" href="#citas"><span data-es>Reserva tu silla</span><span data-en>Book your chair</span></a><a class="btn o" href="tel:+15045182021"><span data-es>Llamar</span><span data-en>Call</span> 504-518-2021</a></div>
+<div class="open" id="openNow"></div>
+<div class="stats"><a href="https://www.google.com/maps/search/?api=1&query=Five%20star%20barbershop%20103%20Terry%20Pkwy%20Ste%20D%2C%20Terrytown%2C%20LA%2070056" target="_blank" rel="noopener"><b>4.9 ★</b><span data-es>en Google</span><span data-en>on Google</span></a><div><b>374</b><span data-es>reseñas</span><span data-en>reviews</span></div><div><b>10–10</b><span data-es>los 7 días</span><span data-en>7 days a week</span></div></div>
+</div></section>
+<section id="trabajos"><div class="wrap">
+<div class="sh rv"><h2><span data-es>Recién salidos de la silla</span><span data-en>Fresh out the chair</span></h2><p><span data-es>Cortes reales hechos en nuestras sillas. Sin filtros.</span><span data-en>Real cuts from our chairs. No filters.</span></p></div>
+<div class="work"><figure class="rv w1"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_900/demos/fivestar/diseno" alt="Five Star Barbershop — diseno"></figure><figure class="rv "><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_600/demos/fivestar/fade" alt="Five Star Barbershop — fade"></figure><figure class="rv "><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_600/demos/fivestar/barba" alt="Five Star Barbershop — barba"></figure><figure class="rv w2"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_900/demos/fivestar/ninos" alt="Five Star Barbershop — ninos"></figure><figure class="rv "><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_600/demos/fivestar/corte" alt="Five Star Barbershop — corte"></figure><figure class="rv "><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_700,h_600/demos/fivestar/rizos" alt="Five Star Barbershop — rizos"></figure></div></div></section>
+<section id="servicios" style="padding-top:0"><div class="wrap menu">
+<div><div class="sh rv" style="margin-bottom:1rem"><h2><span data-es>Servicios</span><span data-en>Services</span></h2></div><div class="svc rv"><div><b><span data-es>Corte</span><span data-en>Haircut</span></b><span><span data-es>Fade, taper o clásico</span><span data-en>Fade, taper or classic</span></span></div><div><b><span data-es>Corte + barba</span><span data-en>Haircut + beard</span></b><span><span data-es>Con perfilado de barba</span><span data-en>With beard line-up</span></span></div><div><b><span data-es>Diseño</span><span data-en>Hair design</span></b><span><span data-es>Líneas y diseños a mano</span><span data-en>Freehand lines & designs</span></span></div><div><b><span data-es>Corte de niño</span><span data-en>Kids' cut</span></b><span><span data-es>Paciencia con los pequeños</span><span data-en>Patient with the little ones</span></span></div><div><b><span data-es>Line-up</span><span data-en>Line-up</span></b><span><span data-es>Perfilado entre cortes</span><span data-en>Edge-up between cuts</span></span></div></div>
+<p style="color:var(--muted);margin-top:1.2rem"><span data-es>Precios en el local. Aceptamos citas y clientes sin cita.</span><span data-en>Prices posted in the shop. Appointments and walk-ins welcome.</span></p></div>
+<div class="stick rv"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_800,h_1000/demos/fivestar/trabajando" alt="Five Star Barbershop"></div>
+</div></section>
+<div class="band"><div class="wrap"><h3><span data-es>374 clientes ya nos dieron 5 estrellas.</span><span data-en>374 clients already rated us on Google.</span></h3><a class="btn" href="#citas"><span data-es>Reservar ahora</span><span data-en>Book now</span></a></div></div>
+<section id="citas"><div class="wrap book">
+<div class="rv"><div class="sh" style="display:block;margin-bottom:1.2rem"><h2><span data-es>Reserva tu cita</span><span data-en>Book your cut</span></h2></div>
+<p style="color:var(--muted)"><span data-es>Escoge barbero, servicio y hora. Tu teléfono envía la solicitud a la barbería por texto y te confirmamos.</span><span data-en>Pick a barber, service and time. Your phone texts the request to the shop and we confirm.</span></p>
+<div class="card" style="margin-top:1.6rem"><h3 style="font-size:1.6rem;margin-bottom:.8rem"><span data-es>Horario</span><span data-en>Hours</span></h3><table class="hours" id="hours"></table></div></div>
+<form class="card rv" data-sms>
+<div class="row2"><div class="f"><label><span data-es>Nombre</span><span data-en>Name</span></label><input name="Nombre" required autocomplete="name"></div><div class="f"><label><span data-es>Teléfono</span><span data-en>Phone</span></label><input name="Tel" type="tel" required autocomplete="tel"></div></div>
+<div class="row2"><div class="f"><label><span data-es>Barbero</span><span data-en>Barber</span></label><select name="Barbero"><option>Gio</option><option>Cualquier barbero / First available</option></select></div><div class="f"><label><span data-es>Servicio</span><span data-en>Service</span></label><select name="Servicio"><option>Haircut</option><option>Haircut + beard</option><option>Hair design</option><option>Kids&#x27; cut</option><option>Line-up</option></select></div></div>
+<div class="row2"><div class="f"><label><span data-es>Día</span><span data-en>Day</span></label><input name="Dia" type="date" required></div><div class="f"><label><span data-es>Hora</span><span data-en>Time</span></label><input name="Hora" type="time" required></div></div>
+<div class="f"><label><span data-es>Notas (opcional)</span><span data-en>Notes (optional)</span></label><textarea name="Notas" placeholder="Low fade, line up..."></textarea></div>
+<button class="btn" type="submit" style="width:100%"><span data-es>Enviar solicitud</span><span data-en>Send request</span></button>
+<div class="ok"><span data-es>¡Listo! Se abrirá tu app de mensajes con la cita.</span><span data-en>Done! Your messages app will open with the request.</span></div>
+</form></div></section>
+<section id="visitanos" style="padding-top:0"><div class="wrap">
+<div class="visit rv"><div class="ph"><img loading="lazy" src="https://res.cloudinary.com/dd3tduggc/image/upload/q_auto:eco,f_auto,c_fill,g_auto,w_900,h_700/demos/fivestar/local" alt="Five Star Barbershop"></div>
+<div class="info"><div class="k"><span data-es>Visítanos</span><span data-en>Visit us</span></div><h3 style="font-size:2.2rem;margin-top:.6rem">103 Terry Pkwy</h3><p style="color:var(--muted)">103 Terry Pkwy Ste D, Terrytown, LA 70056</p>
+<a class="tel" href="tel:+15045182021">504-518-2021</a><a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Five%20star%20barbershop%20103%20Terry%20Pkwy%20Ste%20D%2C%20Terrytown%2C%20LA%2070056" target="_blank" rel="noopener"><span data-es>Cómo llegar</span><span data-en>Directions</span></a></div></div>
+</div></section>
+<iframe class="mapf" loading="lazy" src="https://maps.google.com/maps?q=Five%20star%20barbershop%2C%20103%20Terry%20Pkwy%20Ste%20D%2C%20Terrytown%2C%20LA%2070056&z=15&output=embed" title="Map" style="filter:grayscale(1) invert(.92)"></iframe>
+</main>
+<footer><div class="wrap"><div>&copy; <span data-y></span> Five Star Barbershop &middot; 103 Terry Pkwy Ste D, Terrytown, LA 70056</div><div><span data-es>Sitio por</span><span data-en>Site by</span> NolaDesignCo</div></div></footer>
+<div class="callbar"><a class="c1" href="#citas"><span data-es>Reservar</span><span data-en>Book</span></a><a class="c2" href="tel:+15045182021"><span data-es>Llamar</span><span data-en>Call</span></a></div>
+<script>
+(function(){
+var H=[["Lunes", "Monday", "10 AM – 10 PM", [600, 1320]], ["Martes", "Tuesday", "10 AM – 10 PM", [600, 1320]], ["Miércoles", "Wednesday", "10 AM – 10 PM", [600, 1320]], ["Jueves", "Thursday", "10 AM – 10 PM", [600, 1320]], ["Viernes", "Friday", "10 AM – 10 PM", [600, 1320]], ["Sábado", "Saturday", "10 AM – 10 PM", [600, 1320]], ["Domingo", "Sunday", "10 AM – 10 PM", [600, 1320]]];var t=document.getElementById('hours'),now=new Date(),i=(now.getDay()+6)%7,min=now.getHours()*60+now.getMinutes();
+if(t){H.forEach(function(h,k){var tr=document.createElement('tr');if(k===i)tr.className='today';tr.innerHTML='<td><span data-es>'+h[0]+'</span><span data-en>'+h[1]+'</span></td><td>'+(h[2]?h[2]:'<span data-es>Cerrado</span><span data-en>Closed</span>')+'</td>';t.appendChild(tr)});}
+var th=H[i],open=th[3]&&min>=th[3][0]&&min<th[3][1];var oe=document.getElementById('openNow');
+if(oe)oe.innerHTML='<span class="dot'+(open?'':' off')+'"></span>'+(open?'<span data-es>Abierto ahora</span><span data-en>Open now</span>':'<span data-es>Cerrado ahora</span><span data-en>Closed now</span>')+(th[2]?' &middot; <span data-es>Hoy</span><span data-en>Today</span> '+th[2]:'');
+document.querySelectorAll('[data-y]').forEach(function(x){x.textContent=now.getFullYear()});
+var html=document.documentElement,lb=document.getElementById('lang');try{var s=localStorage.getItem('fivestar-lang');if(s)html.lang=s}catch(e){}
+if(lb)lb.onclick=function(){html.lang=html.lang==='es'?'en':'es';try{localStorage.setItem('fivestar-lang',html.lang)}catch(e){}};
+var b=document.getElementById('burger'),l=document.getElementById('links');b.onclick=function(){l.classList.toggle('open');b.setAttribute('aria-expanded',l.classList.contains('open'))};
+l.querySelectorAll('a').forEach(function(a){a.onclick=function(){l.classList.remove('open')}});
+var hd=document.getElementById('hdr');addEventListener('scroll',function(){hd.classList.toggle('solid',scrollY>window.innerHeight*.55)},{passive:true});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});document.querySelectorAll('.rv').forEach(function(el){io.observe(el)})}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+document.querySelectorAll('form[data-sms]').forEach(function(f){f.addEventListener('submit',function(ev){ev.preventDefault();var p=[];f.querySelectorAll('[name]').forEach(function(x){if(x.value)p.push(x.name+': '+x.value)});var ok=f.querySelector('.ok');if(ok)ok.classList.add('show');var body=encodeURIComponent("Cita - Five Star Barbershop"+'\n'+p.join('\n'));setTimeout(function(){location.href='sms:+15045182021?&body='+body},400)})});
+})();
+</script>
+</body></html>
